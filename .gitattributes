@@ -1,0 +1,2 @@
+# La bitácora solo crece al final: dos ramas que agregan entradas no chocan.
+docs/memory/LOG.md merge=union
