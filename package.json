@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "cv:pdf": "next build --turbopack && tsx scripts/generate-pdf.ts",
     "test": "tsx --test tests/*.test.ts",
-    "ats": "tsx scripts/ats-report.ts"
+    "ats": "tsx scripts/ats-report.ts",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.4",

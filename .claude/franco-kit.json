@@ -1,0 +1,14 @@
+{
+  "$comment": "Generado por franco-kit. No editar a mano: usar /franco-kit:rules.",
+  "version": "2.0.0",
+  "sets": [
+    "core"
+  ],
+  "files": {
+    "core/git-conventions.md": "39afbc272ff1eea5b0e0dc72b2ff3f8d1bcfbf90ac4f29c3f923783b23604606",
+    "core/memory-and-tickets.md": "ff4bb279e32157e5cb6e504aba7ec714bd50d6d271ad61df32c03b3259d9140e",
+    "core/tdd.md": "238086e12d951e81a0b9c8bd6ef1a1133835da8f671f00a51152654f2888d9e5",
+    "core/verification.md": "67ee983acc70a4ed02d615c74d8222d4c46514e6347c4cfe255a80d3bcf44295",
+    "core/workflow.md": "f694fdcb2328a1fc9861c1c3cc1b698779885a5cdb7ce14df885fd94d777407a"
+  }
+}
