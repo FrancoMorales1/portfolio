@@ -1,0 +1,15 @@
+# Bitácora del proyecto
+
+Decisiones y cambios relevantes, en orden cronológico (lo más nuevo al final).
+Hora real con `date '+%Y-%m-%d %H:%M %z'`. Formato:
+
+```
+## AAAA-MM-DD HH:MM ±ZZZZ · T-XXX · decisión | cambio | bug | descubrimiento | pendiente
+Qué pasó, por qué, y qué alternativas se descartaron (1 a 5 líneas).
+```
+
+---
+
+## 2026-12-15 21:48 -0300 · T-001 · decisión
+
+Se aplica la arquitectura de contexto de franco-kit 2.0.0. Diferencias con el kit, en `.claude/rules/flujo.md`: rama única `main` (merge = deploy en Vercel, lo hace Franco), npm en vez de pnpm, `node:test` + `tsx` y sin Husky. No se migra a pnpm ni se agrega `development`: el repo es chico y no lo justifica.
