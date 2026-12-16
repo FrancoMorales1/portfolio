@@ -6,6 +6,7 @@ import "../globals.css";
 import Header from "@/components/layout/Header";
 import ThemeProvider from "@/components/layout/ThemeProvider";
 import { LANGS, cv, isLang, pdfPath } from "@/data/cv";
+import { SITE_URL } from "@/lib/site";
 
 // Geist (OFL) en instancias estáticas generadas desde la fuente variable. Con la variable,
 // Chromium la embebe en el PDF como Type3 y los parsers ATS extraen texto roto ("T inZip").
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!isLang(lang)) return {};
   const data = cv[lang];
   return {
-    metadataBase: new URL("https://www.francomorales.me"),
+    metadataBase: new URL(SITE_URL),
     title: data.labels.pageTitle,
     description: data.labels.metaDescription,
     alternates: {
@@ -45,7 +46,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: data.labels.pageTitle,
       description: data.labels.metaDescription,
       locale: lang === "es" ? "es_AR" : "en_US",
+      url: `/${lang}`,
     },
+    // La imagen la toma de opengraph-image.tsx; sin card grande, X y otros la muestran chica.
+    twitter: { card: "summary_large_image" },
   };
 }
 
