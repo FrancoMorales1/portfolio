@@ -29,3 +29,7 @@ Bullets con métricas reales que pasó Franco (consultoría 700 → 7.000 person
 ## 2026-12-20 23:55 -0300 · T-003 · cambio
 
 Se agrega Carrot (alwaystrue Hackathon, Cardano, dic. 2026): Franco escribió en Aiken los contratos de plataforma, eventos, lotes y venta primaria en un equipo de 4 (según el README del repo). No entraba en una página: sale TinZip, el proyecto más flojo (universitario, sin usuarios). Score sin cambios (ES 94, EN 89).
+
+## 2026-12-21 00:20 -0300 · T-003 · cambio
+
+Habilidades con respaldo en la tesis, Carrot, el freelance y el server de Franco: Aiken, Hugging Face, scikit-learn, pandas, NumPy, Optuna, NestJS, PostgreSQL, REST APIs, Testing, Linux y Cardano. Bases de datos y herramientas quedan en un solo grupo para seguir en una página. Score ATS ES 94 → 97, EN 89 → 97. Se descartó meter keywords ocultas en el PDF: los ATS lo detectan como keyword stuffing y el texto extraído lo ve el reclutador. Docker, TensorFlow, AWS, CI/CD y Agile no se agregan: no hay evidencia de que Franco los use.

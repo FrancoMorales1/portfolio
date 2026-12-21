@@ -158,11 +158,10 @@ export const cv: Record<Lang, CV> = {
       },
     ],
     skills: [
-      { name: "Lenguajes", items: ["Python", "TypeScript", "JavaScript", "SQL"] },
-      { name: "Frameworks y librerías", items: ["PyTorch", "Next.js", "React", "Node.js", "Tailwind CSS", "Unity"] },
-      { name: "Bases de datos", items: ["MongoDB", "Bases de datos relacionales"] },
-      { name: "Áreas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum)"] },
-      { name: "Herramientas", items: ["Git", "GitHub"] },
+      { name: "Lenguajes", items: ["Python", "TypeScript", "JavaScript", "SQL", "Aiken"] },
+      { name: "Frameworks y librerías", items: ["PyTorch", "Hugging Face", "scikit-learn", "pandas", "NumPy", "Optuna", "Next.js", "NestJS", "React", "Node.js", "Tailwind CSS", "Unity"] },
+      { name: "Áreas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum, Cardano)", "REST APIs", "Testing"] },
+      { name: "Bases de datos y herramientas", items: ["PostgreSQL", "MongoDB", "Git", "GitHub", "Linux"] },
       {
         name: "Habilidades blandas",
         items: ["Aprendizaje acelerado", "Resolución de problemas", "Disciplina y resiliencia", "Trabajo en equipo"],
@@ -282,11 +281,10 @@ export const cv: Record<Lang, CV> = {
       },
     ],
     skills: [
-      { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "SQL"] },
-      { name: "Frameworks & libraries", items: ["PyTorch", "Next.js", "React", "Node.js", "Tailwind CSS", "Unity"] },
-      { name: "Databases", items: ["MongoDB", "Relational databases"] },
-      { name: "Areas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum)"] },
-      { name: "Tools", items: ["Git", "GitHub"] },
+      { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "SQL", "Aiken"] },
+      { name: "Frameworks & libraries", items: ["PyTorch", "Hugging Face", "scikit-learn", "pandas", "NumPy", "Optuna", "Next.js", "NestJS", "React", "Node.js", "Tailwind CSS", "Unity"] },
+      { name: "Areas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum, Cardano)", "REST APIs", "Testing"] },
+      { name: "Databases & tools", items: ["PostgreSQL", "MongoDB", "Git", "GitHub", "Linux"] },
       {
         name: "Soft skills",
         items: ["Accelerated learning", "Problem solving", "Discipline and resilience", "Teamwork"],
