@@ -95,7 +95,7 @@ const BUZZWORDS = [
 ];
 
 /** Camel-case legítimo; cualquier otro "minúsculaMayúscula" indica palabras pegadas por el parser. */
-const CAMEL_ALLOW = /^(PyTorch|JavaScript|TypeScript|MongoDB|GitHub|NodeJS|NextJS|OverReaction|goFLUENT|TinZip|FastAPI|PostgreSQL|MySQL|NumPy|TensorFlow|LinkedIn|CyberAR|FrancoMorales\d*|DevOps|iOS|macOS|McDonald)$/;
+const CAMEL_ALLOW = /^(PyTorch|JavaScript|TypeScript|MongoDB|GitHub|NodeJS|NextJS|OverReaction|goFLUENT|TinZip|FastAPI|PostgreSQL|MySQL|NumPy|TensorFlow|LinkedIn|CyberAR|FrancoMorales\d*|DevOps|iOS|macOS|McDonald|NestJS|WhatsApp|RoBERTa|CodeBERT)$/;
 
 const pct = (n: number) => `${Math.round(n * 100)} %`;
 

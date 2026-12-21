@@ -69,7 +69,7 @@ const ggjLinks: Link[] = [
   { label: "GitHub", href: "https://github.com/FrancoMorales1/Overreaction" },
   { label: "Global Game Jam", href: "https://globalgamejam.org/games/2026/over-reaction-2" },
 ];
-const tinzipLinks: Link[] = [{ label: "GitHub", href: "https://github.com/FrancoMorales1/TinZip" }];
+const carrotLinks: Link[] = [{ label: "GitHub", href: "https://github.com/gian-magliotti/zanahoria" }];
 const certificatePdf = "/certificates/certificate-language-proficiency.pdf";
 const cyberarUrl = "https://www.cyberar.fie.undef.edu.ar/certificados/CYBERAR-2026-000234";
 const credentialId = "15c68c5f-0d97-490c-bdc1-1b59bc234be5";
@@ -87,14 +87,14 @@ export const cv: Record<Lang, CV> = {
         org: "Autónomo",
         period: "Ene. 2026 – Actualidad",
         location: "Remoto",
-        bullets: ["Desarrollo soluciones de software a medida para clientes independientes."],
+        bullets: ["Desarrollo una aplicación web a medida para un cliente con Next.js, NestJS y PostgreSQL."],
       },
       {
         title: "Ayudante Alumno Adscripto – Bases de Datos",
         org: "Universidad Nacional de Mar del Plata",
         period: "Mar. 2026 – Actualidad",
         location: "Mar del Plata, Argentina",
-        bullets: ["Acompaño la enseñanza de la asignatura Bases de Datos como apoyo docente."],
+        bullets: ["Dicto clases, respondo consultas y corrijo parciales de Bases de Datos para 45 alumnos."],
       },
       {
         title: "Consultor de Operaciones y Tecnología",
@@ -102,8 +102,8 @@ export const cv: Record<Lang, CV> = {
         period: "Jun. 2021 – Dic. 2024",
         location: "Remoto / Híbrido",
         bullets: [
-          "Optimicé y automaticé procesos operativos.",
-          "Resolví problemas técnicos complejos del negocio.",
+          "Automaticé la atención por WhatsApp de un cliente: de 700 a 7.000 personas atendidas por día (10x).",
+          "Automaticé tareas de publicidad con navegadores antidetección y tareas web con scraping.",
         ],
       },
     ],
@@ -113,10 +113,21 @@ export const cv: Record<Lang, CV> = {
         org: "Proyecto final de carrera · Universidad Nacional de Mar del Plata",
         period: "Ene. 2026 – Actualidad",
         bullets: [
-          "Aplico técnicas de Deep Learning para detectar automáticamente vulnerabilidades en smart contracts sobre la blockchain de Ethereum.",
-          "Implemento los modelos en Python con PyTorch.",
+          "Entreno 3 Transformers (RoBERTa, CodeBERT, SmartBERTv2) para detectar 4 vulnerabilidades en Solidity.",
+          "Construí un dataset de 14.637 funciones etiquetadas con Slither y optimicé hiperparámetros con Optuna y validación cruzada de 10 folds.",
+          "Desarrollé una extensión de VS Code que analiza contratos con el modelo en forma local (ONNX Runtime).",
         ],
-        tags: ["Python", "PyTorch", "Deep Learning", "Ethereum"],
+        tags: ["Python", "PyTorch", "Transformers", "Solidity", "Ethereum"],
+      },
+      {
+        title: "Carrot · alwaystrue Hackathon (Cardano)",
+        org: "Proyecto grupal",
+        period: "Dic. 2026",
+        bullets: [
+          "Desarrollé en Aiken los contratos de eventos, lotes y venta de una ticketera en Cardano (equipo de 4).",
+        ],
+        tags: ["Aiken", "Cardano", "Smart contracts"],
+        links: carrotLinks,
       },
       {
         title: "OverReaction · Global Game Jam 2026",
@@ -124,19 +135,10 @@ export const cv: Record<Lang, CV> = {
         period: "Ene. 2026 – Feb. 2026",
         location: "Mar del Plata, Argentina",
         bullets: [
-          "Desarrollé un videojuego en equipo con Unity durante la Global Game Jam.",
-          "Iteré el diseño con una metodología iterativa y aprendizaje acelerado.",
+          "Desarrollé en Unity, junto a otro programador, un videojuego hecho en unas 24 horas por un equipo de 5 personas.",
         ],
         tags: ["Unity", "Trabajo en equipo"],
         links: ggjLinks,
-      },
-      {
-        title: "TinZip",
-        org: "Proyecto personal",
-        period: "",
-        bullets: ["Construí una aplicación web con Next.js, Tailwind CSS y MongoDB para comprimir, encriptar y compartir archivos."],
-        tags: ["Next.js", "Tailwind CSS", "MongoDB"],
-        links: tinzipLinks,
       },
     ],
     education: [
@@ -156,11 +158,10 @@ export const cv: Record<Lang, CV> = {
       },
     ],
     skills: [
-      { name: "Lenguajes", items: ["Python", "TypeScript", "JavaScript", "SQL"] },
-      { name: "Frameworks y librerías", items: ["PyTorch", "Next.js", "React", "Node.js", "Tailwind CSS", "Unity"] },
-      { name: "Bases de datos", items: ["MongoDB", "Bases de datos relacionales"] },
-      { name: "Áreas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum)"] },
-      { name: "Herramientas", items: ["Git", "GitHub"] },
+      { name: "Lenguajes", items: ["Python", "TypeScript", "JavaScript", "SQL", "Aiken"] },
+      { name: "Frameworks y librerías", items: ["PyTorch", "Hugging Face", "scikit-learn", "pandas", "NumPy", "Optuna", "Next.js", "NestJS", "React", "Node.js", "Tailwind CSS", "Unity"] },
+      { name: "Áreas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum, Cardano)", "REST APIs", "Testing"] },
+      { name: "Bases de datos y herramientas", items: ["PostgreSQL", "MongoDB", "Git", "GitHub", "Linux"] },
       {
         name: "Habilidades blandas",
         items: ["Aprendizaje acelerado", "Resolución de problemas", "Disciplina y resiliencia", "Trabajo en equipo"],
@@ -209,21 +210,24 @@ export const cv: Record<Lang, CV> = {
         org: "Self-employed",
         period: "Jan 2026 – Present",
         location: "Remote",
-        bullets: ["Develop custom software solutions for independent clients."],
+        bullets: ["Develop a custom web application for a client with Next.js, NestJS, and PostgreSQL."],
       },
       {
         title: "Teaching Assistant – Database Systems",
         org: "Universidad Nacional de Mar del Plata",
         period: "Mar 2026 – Present",
         location: "Mar del Plata, Argentina",
-        bullets: ["Support instruction of the undergraduate Database Systems course."],
+        bullets: ["Teach classes, answer questions, and grade exams for 45 Database Systems students."],
       },
       {
         title: "Operations and Technology Consultant",
         org: "Services Sector (Confidential)",
         period: "Jun 2021 – Dec 2024",
         location: "Remote / Hybrid",
-        bullets: ["Optimized and automated operational processes.", "Solved complex technical problems for the business."],
+        bullets: [
+          "Automated a client's WhatsApp customer service, growing from 700 to 7,000 people served per day (10x).",
+          "Automated ad tasks with anti-detect browsers and web tasks with scraping.",
+        ],
       },
     ],
     projects: [
@@ -232,10 +236,21 @@ export const cv: Record<Lang, CV> = {
         org: "Capstone Project · Universidad Nacional de Mar del Plata",
         period: "Jan 2026 – Present",
         bullets: [
-          "Apply Deep Learning techniques to automatically detect vulnerabilities in smart contracts on the Ethereum blockchain.",
-          "Implement the models in Python with PyTorch.",
+          "Train 3 Transformer models (RoBERTa, CodeBERT, SmartBERTv2) to detect 4 vulnerability types in Solidity.",
+          "Built a dataset of 14,637 Slither-labeled functions and tuned hyperparameters with Optuna and 10-fold cross-validation.",
+          "Developed a VS Code extension that runs the model locally to analyze contracts (ONNX Runtime).",
         ],
-        tags: ["Python", "PyTorch", "Deep Learning", "Ethereum"],
+        tags: ["Python", "PyTorch", "Transformers", "Solidity", "Ethereum"],
+      },
+      {
+        title: "Carrot · alwaystrue Hackathon (Cardano)",
+        org: "Team project",
+        period: "Dec 2026",
+        bullets: [
+          "Developed Aiken contracts for events, lots, and ticket sales of a Cardano ticketing app (team of 4).",
+        ],
+        tags: ["Aiken", "Cardano", "Smart contracts"],
+        links: carrotLinks,
       },
       {
         title: "OverReaction · Global Game Jam 2026",
@@ -243,19 +258,10 @@ export const cv: Record<Lang, CV> = {
         period: "Jan 2026 – Feb 2026",
         location: "Mar del Plata, Argentina",
         bullets: [
-          "Built a video game as a team with Unity during the Global Game Jam.",
-          "Refined the design through an iterative methodology and accelerated learning.",
+          "Developed a Unity game with another programmer in about 24 hours, as part of a 5-person team.",
         ],
         tags: ["Unity", "Teamwork"],
         links: ggjLinks,
-      },
-      {
-        title: "TinZip",
-        org: "Personal project",
-        period: "",
-        bullets: ["Built a web application with Next.js, Tailwind CSS, and MongoDB to compress, encrypt, and share files."],
-        tags: ["Next.js", "Tailwind CSS", "MongoDB"],
-        links: tinzipLinks,
       },
     ],
     education: [
@@ -275,11 +281,10 @@ export const cv: Record<Lang, CV> = {
       },
     ],
     skills: [
-      { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "SQL"] },
-      { name: "Frameworks & libraries", items: ["PyTorch", "Next.js", "React", "Node.js", "Tailwind CSS", "Unity"] },
-      { name: "Databases", items: ["MongoDB", "Relational databases"] },
-      { name: "Areas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum)"] },
-      { name: "Tools", items: ["Git", "GitHub"] },
+      { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "SQL", "Aiken"] },
+      { name: "Frameworks & libraries", items: ["PyTorch", "Hugging Face", "scikit-learn", "pandas", "NumPy", "Optuna", "Next.js", "NestJS", "React", "Node.js", "Tailwind CSS", "Unity"] },
+      { name: "Areas", items: ["Deep Learning", "Machine Learning", "Smart contracts", "Blockchain (Ethereum, Cardano)", "REST APIs", "Testing"] },
+      { name: "Databases & tools", items: ["PostgreSQL", "MongoDB", "Git", "GitHub", "Linux"] },
       {
         name: "Soft skills",
         items: ["Accelerated learning", "Problem solving", "Discipline and resilience", "Teamwork"],
