@@ -6,7 +6,7 @@ type: feat # feat | fix | refactor | perf | test | docs | build | ci | chore
 created: 2026-12-20 23:20 -0300
 updated: 2026-12-20 23:20 -0300
 branch: jarvis/feat/T-003-metricas-cv
-pr: # se completa al abrir el PR
+pr: https://github.com/FrancoMorales1/portfolio/pull/5
 ---
 
 ## Contexto
