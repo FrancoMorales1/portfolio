@@ -69,7 +69,7 @@ const ggjLinks: Link[] = [
   { label: "GitHub", href: "https://github.com/FrancoMorales1/Overreaction" },
   { label: "Global Game Jam", href: "https://globalgamejam.org/games/2026/over-reaction-2" },
 ];
-const tinzipLinks: Link[] = [{ label: "GitHub", href: "https://github.com/FrancoMorales1/TinZip" }];
+const carrotLinks: Link[] = [{ label: "GitHub", href: "https://github.com/gian-magliotti/zanahoria" }];
 const certificatePdf = "/certificates/certificate-language-proficiency.pdf";
 const cyberarUrl = "https://www.cyberar.fie.undef.edu.ar/certificados/CYBERAR-2026-000234";
 const credentialId = "15c68c5f-0d97-490c-bdc1-1b59bc234be5";
@@ -120,6 +120,16 @@ export const cv: Record<Lang, CV> = {
         tags: ["Python", "PyTorch", "Transformers", "Solidity", "Ethereum"],
       },
       {
+        title: "Carrot · alwaystrue Hackathon (Cardano)",
+        org: "Proyecto grupal",
+        period: "Dic. 2026",
+        bullets: [
+          "Desarrollé en Aiken los contratos de eventos, lotes y venta de una ticketera en Cardano (equipo de 4).",
+        ],
+        tags: ["Aiken", "Cardano", "Smart contracts"],
+        links: carrotLinks,
+      },
+      {
         title: "OverReaction · Global Game Jam 2026",
         org: "Proyecto grupal",
         period: "Ene. 2026 – Feb. 2026",
@@ -129,16 +139,6 @@ export const cv: Record<Lang, CV> = {
         ],
         tags: ["Unity", "Trabajo en equipo"],
         links: ggjLinks,
-      },
-      {
-        title: "TinZip",
-        org: "Proyecto universitario",
-        period: "",
-        bullets: [
-          "Construí una app en Next.js y MongoDB para compartir archivos cifrados con AES-256 en el navegador.",
-        ],
-        tags: ["Next.js", "Tailwind CSS", "MongoDB"],
-        links: tinzipLinks,
       },
     ],
     education: [
@@ -244,6 +244,16 @@ export const cv: Record<Lang, CV> = {
         tags: ["Python", "PyTorch", "Transformers", "Solidity", "Ethereum"],
       },
       {
+        title: "Carrot · alwaystrue Hackathon (Cardano)",
+        org: "Team project",
+        period: "Dec 2026",
+        bullets: [
+          "Developed Aiken contracts for events, lots, and ticket sales of a Cardano ticketing app (team of 4).",
+        ],
+        tags: ["Aiken", "Cardano", "Smart contracts"],
+        links: carrotLinks,
+      },
+      {
         title: "OverReaction · Global Game Jam 2026",
         org: "Team project",
         period: "Jan 2026 – Feb 2026",
@@ -253,16 +263,6 @@ export const cv: Record<Lang, CV> = {
         ],
         tags: ["Unity", "Teamwork"],
         links: ggjLinks,
-      },
-      {
-        title: "TinZip",
-        org: "University project",
-        period: "",
-        bullets: [
-          "Built a Next.js, Tailwind CSS, and MongoDB app to share files encrypted in the browser with AES-256.",
-        ],
-        tags: ["Next.js", "Tailwind CSS", "MongoDB"],
-        links: tinzipLinks,
       },
     ],
     education: [

@@ -25,3 +25,7 @@ El CI de los PRs fallaba en `npm audit --audit-level=high` por advisories nuevos
 ## 2026-12-20 23:20 -0300 · T-003 · cambio
 
 Bullets con métricas reales que pasó Franco (consultoría 700 → 7.000 personas/día, 45 alumnos, equipo de 5 en ~24 h) y datos de la tesis (3 Transformers, 4 vulnerabilidades, dataset de 14.637 funciones, 10 folds, extensión de VS Code). Score ATS ES 75 → 94 y EN → 89, impacto 0 → 10. Para seguir en una página se juntaron bullets y quedó uno por la Game Jam. No se pone el F1 del modelo: en la tesis todavía no está cerrado.
+
+## 2026-12-20 23:55 -0300 · T-003 · cambio
+
+Se agrega Carrot (alwaystrue Hackathon, Cardano, dic. 2026): Franco escribió en Aiken los contratos de plataforma, eventos, lotes y venta primaria en un equipo de 4 (según el README del repo). No entraba en una página: sale TinZip, el proyecto más flojo (universitario, sin usuarios). Score sin cambios (ES 94, EN 89).

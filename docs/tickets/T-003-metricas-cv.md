@@ -27,6 +27,7 @@ freelance, ayudantía, Game Jam) y la tesis; TinZip sale de su repo público.
 
 ## Notas
 
+- Se suma Carrot (alwaystrue Hackathon, Cardano): parte de Franco = contratos on-chain L1 en Aiken (README del repo). Para seguir en 1 página sale TinZip.
 - Las métricas del modelo (F1) no se ponen: en la tesis todavía figuran como "[Verificar]".
 - "1000 %" de Franco = 700 → 7.000 por día, que es 10x (+900 %): se escribe "10x".
 - `npm run ats` sobre el PDF no detecta bullets (las viñetas son CSS, no texto); el test sí, porque los toma de `cv.ts`.
